@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Repvelio Privacy Policy: local workout and profile data, security, backups, exports and deletion.">
+  <link rel="icon" href="data:,">
+  <title>Repvelio Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    body { max-width: 44rem; margin: 2rem auto; padding: 0 1.25rem; color: #24343a; background: #fff; font: 1rem/1.65 system-ui, sans-serif; overflow-wrap: break-word; }
+    h1 { font-size: 1.8rem; line-height: 1.25; }
+    h2 { margin-top: 1.75rem; font-size: 1.15rem; }
+    .metadata { color: #526169; font-size: .9rem; }
+    a { color: #086c4b; text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    @media print { body { max-width: none; margin: 0; color: #000; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Repvelio Privacy Policy</h1>
+    <p class="metadata">Developer: the_mad_hatter<br>Last updated: <time datetime="2026-12-10">10 December 2026</time></p>
+    <p>Repvelio is an offline workout planner and training diary. No account is required. The developer does not collect, receive, sell or share your workout records or profile data through the app.</p>
+
+    <h2>Data and its use</h2>
+    <p>Workout plans, exercises, training dates, sets, loads, repetitions, planned cardio minutes and saved results are processed on your device to provide your diary, progress history and records for the maximum weight used in each exercise. Draft workouts and preferences are also stored locally. You can optionally enter profile details such as height and body weight measurements to view their history.</p>
+    <p>Repvelio works offline, without advertising, analytics, telemetry, remote crash reporting or automatic uploads. It does not require a cloud account or a server run by the developer to store your records.</p>
+
+    <h2>Local security and app lock</h2>
+    <p>Repvelio automatically encrypts personal data stored inside the app, including its database and any personal content it stores. Encryption keys are protected locally and excluded from backups and exports. Local encryption applies even when the optional app lock is off.</p>
+    <p>App lock is off by default and can be enabled in settings, using Android authentication with an optional fingerprint or system biometric method and the device screen-lock credential as an alternative. Repvelio receives the authentication result, not your fingerprint data or phone PIN, pattern or password. App-lock preferences and an unlocked authentication state are not transferred in backups.</p>
+
+    <h2>Backups, exports and sharing</h2>
+    <p>A <code>.repvelio-backup</code> file contains the app's complete restorable state, including plans, workout history, drafts, personal exercises, profile data and transferable preferences. You can create one manually or enable daily or weekly backups, with weekly suggested, after selecting a local folder on your device.</p>
+    <p><strong>Backups have no password and are not encrypted by Repvelio.</strong> Plans and individual saved sessions can also be exported as readable PDF, PNG or importable JSON files. A session export includes its recorded loads and repetitions. Anyone who obtains a backup or exported file can read its contents. The encryption used inside the app does not protect these separate files.</p>
+    <p>Backup restoration on another installation does not require the original device's encryption key. Imported personal data is encrypted again when stored inside the destination app. The developer has no remote access to your records or local encryption keys.</p>
+    <p>Repvelio does not automatically upload these files or synchronize with a cloud service. If you choose to copy or share a file through another app or service, the recipient and that service handle the copy under their own practices and privacy policies.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Local records remain until you remove them using available app controls, clear the app's storage in Android or uninstall it. Backups and exports saved outside the app's private storage remain separate and must be deleted from their saved locations.</p>
+    <p>Repvelio retains the five most recent successful full backups it manages in the selected folder, counting manual and automatic copies together. Older managed backups are removed only after a new copy is completed and verified. Failed backups do not remove previous valid copies; cleanup errors may temporarily leave extra copies. Exported plans, sessions and unrelated files are not included in this cleanup.</p>
+    <p>Turning off automatic backups stops the schedule without deleting existing saved files. The developer cannot delete or recover records stored only on your device.</p>
+
+    <h2>Support</h2>
+    <p>For privacy questions, email <a href="mailto:themadhatterapp@libero.it">themadhatterapp@libero.it</a>. If you contact support, your email address and message are processed by the developer and the email providers involved to answer your request. Support correspondence is retained as needed to respond and meet applicable legal obligations. Avoid sending PINs, encryption keys or full backups.</p>
+
+    <h2>This website</h2>
+    <p>This page contains no analytics, cookies or tracking scripts and loads no external fonts or embedded resources from other websites. Its hosting provider may process technical requests, including IP addresses and browser details, to deliver and secure the page.</p>
+
+    <h2>Changes</h2>
+    <p>This policy is updated when the app's data handling changes. The date at the top identifies the latest revision.</p>
+  </main>
+</body>
+</html>
